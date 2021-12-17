@@ -6,7 +6,7 @@
 
 Then saved the rules to a file so I could add the relevant ones back later 
 
-****$ sudo iptables-save > ~/iptables-rules****
+> **$ sudo iptables-save > ~/iptables-rules**
 
 Then ran these rules to effectively disable iptables by allowing all traffic through:  
 
