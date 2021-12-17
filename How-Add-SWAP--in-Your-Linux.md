@@ -1,4 +1,4 @@
-# -----------------**Add SWAP IN UBUNTU**---------------------------
+# -----------------**Add SWAP IN UBUNTU**-------------------------
 
 ``sudo swapon --show``   : to show current swap if available if not show then add swap bitch 
 
