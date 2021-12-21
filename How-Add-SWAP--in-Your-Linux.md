@@ -1,10 +1,16 @@
-# -----------------**Add SWAP IN UBUNTU**-------------------------
+# -----------------****Add SWAP IN UBUNTU****-------------------------
 
-``sudo swapon --show``   : to show current swap if available if not show then add swap bitch 
+to show current swap if available if not show then add swap bitch 
+```bash
+sudo swapon --show
+```
 
-``sudo fallocate -l 10G /swapfile``      
+Add SWAP memory in GB
+```bash
+sudo fallocate -l 10G /swapfile
+```      
 
-: add SWAP memory in GB
+
 
 if your machine tatti and not work above, then try this
 
