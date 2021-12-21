@@ -6,7 +6,8 @@
 
 if your machine tatti and not work above, then try this
 
-``sudo dd if=/dev/zero of=/swapfile bs=1024 count=4M``    : (1K * 4M = 4 GiB)
+```bash
+   sudo dd if=/dev/zero of=/swapfile bs=1024 count=4M```    : (1K * 4M = 4 GiB)
 
 ``sudo chmod 600 /swapfile``   : She Needs Permission
 
