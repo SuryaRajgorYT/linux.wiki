@@ -1,11 +1,11 @@
 # -----------------****Add SWAP IN UBUNTU****-------------------------
 
-to show current swap if available if not show then add swap bitch 
+1) to show current swap if available if not show then add swap bitch 
 ```bash
 sudo swapon --show
 ```
 
-Add SWAP memory in GB
+2)Add SWAP memory in GB
 ```bash
 sudo fallocate -l 10G /swapfile
 ```      
@@ -17,9 +17,14 @@ if your machine tatti and not work above, then try this
 ```bash
    sudo dd if=/dev/zero of=/swapfile bs=1024 count=4M
    ```   
- : (1K * 4M = 4 GiB)
+ (1K * 4M = 4 GiB)
 
-``sudo chmod 600 /swapfile``   : She Needs Permission
+Now You Proposed A Girl Now Time For **Ghapaghap**
+
+3) She Needs Permission
+```bash
+sudo chmod 600 /swapfile
+```  
 
 ``sudo mkswap /swapfile``      : if she got permission from papa, then she made area for your dick
 
