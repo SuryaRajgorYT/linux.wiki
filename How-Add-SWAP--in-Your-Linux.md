@@ -2,12 +2,16 @@
 
 ``sudo swapon --show``   : to show current swap if available if not show then add swap bitch 
 
-``sudo fallocate -l 10G /swapfile``      : add SWAP memory in GB
+``sudo fallocate -l 10G /swapfile``      
+
+: add SWAP memory in GB
 
 if your machine tatti and not work above, then try this
 
 ```bash
-   sudo dd if=/dev/zero of=/swapfile bs=1024 count=4M```    : (1K * 4M = 4 GiB)
+   sudo dd if=/dev/zero of=/swapfile bs=1024 count=4M
+   ```   
+ : (1K * 4M = 4 GiB)
 
 ``sudo chmod 600 /swapfile``   : She Needs Permission
 
